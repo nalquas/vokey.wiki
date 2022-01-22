@@ -6,5 +6,5 @@ Each event contains the following:
 - Title: The name of the event.
 - Description: A short description of what the event does.
 - Commands: A list of voice commands that should trigger the event.
-- [Actions](Actions.md): A list of actions (or what is done when the event is
+- [Actions](Actions): A list of actions (or what is done when the event is
 activated).
