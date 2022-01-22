@@ -5,12 +5,12 @@ Vokey is an application that runs user-defined macros when specific keywords are
 detected by voice recognition.
 
 Vokey is seperated into two different programs:
-- [vokey_service](vokey_service.md): This runs in the background doing voice recognition and
+- [[vokey_service|vokey_service.md]]: This runs in the background doing voice recognition and
 activating corresponding actions.
-- [vokey_manager](vokey_manager.md): This is a configuration tool to allow for easier use of Vokey, using a [graphical interface](Interface.md).
+- [[vokey_manager|vokey_manager.md]]: This is a configuration tool to allow for easier use of Vokey, using a [[graphical interface|Interface.md]].
 
-Vokey allows you to configure multiple [profiles](Profiles.md).
-Each profile contains several [events](Events.md), which in turn activate [actions](Actions.md).
+Vokey allows you to configure multiple [[profiles|Profiles.md]].
+Each profile contains several [[events|Events.md]], which in turn activate [[actions|Actions.md]].
 
 ## How do I contribute?
 A good first step is to report any problems you encounter in the
